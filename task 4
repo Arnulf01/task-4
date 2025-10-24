@@ -1,0 +1,26 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	setlocale(LC_ALL, "RU");
+
+	cout << "ввидите число: ";
+	int num;
+	int num3;
+	cin >> num;
+	for (int num2 = 1; num2 < 10; num2++) {
+		cout << "решите пример: " << num << "*" << num2 << endl << "ответ: ";
+		cin >> num3;
+		if (num3 == num * num2) {
+			cout << "вы решили пример" << endl;
+		}
+		else {
+			cout << "попробуйте в следуйщий раз" << endl;
+			break;
+		}
+		if (num2 == 9 and num3 == num * num2) {
+			cout << "примеры решены";
+		}
+	}
+}
